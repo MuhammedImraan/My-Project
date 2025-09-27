@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #2d3748;
+  color: white;
+}
+
+.logo {
+  margin-right: auto;
+}
+
+.button-panel {
+  display: flex;
+  justify-content: center; 
+  gap: 10px;
+}
+
+.button-panel button {
+  background-color: #2d3748; 
+  color: white;
+  border: 1px solid white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.button-panel button:hover {
+  background-color: #4a5568; 
+}
+
+.cart-container {
+  margin-left: auto; 
+  position: relative;
+  cursor: pointer;
+}
+
+.cart-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+}
